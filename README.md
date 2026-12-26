@@ -1,16 +1,15 @@
-## Hi there 👋
+# Howdy, I'm UberScallop53 🍕
 
-<!--
-**UberScallop53/UberScallop53** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · Building a game engine
 
-Here are some ideas to get you started:
+**These days:** Exploring debugging; Building a weekend experiment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**When I'm not coding:** Never far from reading papers. A firm believer in good documentation.
+
+**About me:** Game developer · Rust & WebAssembly.
+
+**On my radar:** developer tooling, databases and performance
+
+**Languages:** Learning Norwegian & Bulgarian
+
+**Tech I use:** Python & PyTorch, Python & SQL, PHP, HTML & CSS, OCaml, Python & pandas
